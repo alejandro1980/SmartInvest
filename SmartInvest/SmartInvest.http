@@ -1,0 +1,6 @@
+@SmartInvest_HostAddress = http://localhost:5277
+
+GET {{SmartInvest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
